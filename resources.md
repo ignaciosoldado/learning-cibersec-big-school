@@ -1,5 +1,4 @@
-# 🛠️ Toolbox & Resources: Hacking Ético
-
+# 🛠️ Recursos
 Esta es la recopilación de las herramientas y recursos clave utilizados y mencionados durante el taller. Cada una cumple una función específica en las distintas fases de un **Pentest** o en el análisis de seguridad.
 
 ## 🔍 Reconocimiento y Escaneo
