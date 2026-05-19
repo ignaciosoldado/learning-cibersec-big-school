@@ -40,5 +40,4 @@ Esta es la recopilación de las herramientas y recursos clave utilizados y menci
 ## 📚 Recursos de Formación Mencionado
 
 - **eJPT (Junior Penetration Tester):** Certificación práctica de nivel entrada recomendada durante el taller. [Más info aquí](https://www.google.com/search?q=https://ine.com/learning/certifications/ejpt-v2).
-    
 - **OWASP Top 10:** El documento de referencia con los 10 riesgos de seguridad web más críticos. [Ver OWASP Top 10](https://owasp.org/www-project-top-ten/).
