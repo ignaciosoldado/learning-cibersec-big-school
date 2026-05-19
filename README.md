@@ -1,7 +1,6 @@
 # learning-cibersec-big-school
 Este repositorio contiene mis apuntes realizados durante el curso de Ciberseguridad en BigSchool. El objetivo es documentar mi progreso y tener un entorno de consulta técnica.
 
-```
 # 🛡️ Hacking Ético & Ciberseguridad: De Cero a Pentester 🚀
 
 ![Hacking Banner](https://img.shields.io/badge/Status-Educational-green) ![License](https://img.shields.io/badge/License-MIT-blue) ![Level](https://img.shields.io/badge/Level-Beginner--to--Intermediate-orange)
@@ -45,7 +44,7 @@ Repositorio con los apuntes, metodologías y casos prácticos desarrollados dura
 
 ## 📈 Conclusiones Técnicas
 
-> [!IMPORTANT]
+> [!IMPORTANTE]
 > **El "Exploit Chaining" es la clave:** Un fallo leve de XSS, combinado con una mala gestión de sesiones, puede derivar en un compromiso total de la infraestructura. La seguridad no es un producto, es un proceso constante.
 
 ---
@@ -59,6 +58,3 @@ Este taller es la base para el **Máster de Ciberseguridad y Hacking Ético** de
 
 ## ⚖️ Disclaimer
 *Este repositorio tiene fines exclusivamente educativos. Toda la actividad documentada se ha realizado en entornos controlados, legalmente autorizados y bajo una metodología de hacking ético. No se promueve el uso de estas técnicas para fines ilícitos.*
-```
-
-acer networking.
